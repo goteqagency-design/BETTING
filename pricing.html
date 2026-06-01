@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PointzWin – Pricing</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--pw-blue:#0d1b2a;--pw-accent:#2dd4bf;--pw-gold:#fbbf24;--pw-pop:#3b82f6;}
+    html,body{font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, 'Apple Color Emoji','Segoe UI Emoji'; background:#0b1220;}
+    .glass{backdrop-filter:saturate(180%) blur(14px); background:rgba(255,255,255,0.06);}
+    .card{background:#0f172a; border:1px solid rgba(255,255,255,.08)}
+    .highlight{box-shadow:0 0 0 2px rgba(59,130,246,.35), 0 12px 40px rgba(59,130,246,.25)}
+    .vip{background: radial-gradient(1200px 500px at 80% -20%, rgba(251,191,36,.25), transparent), #0b0f1a;}
+    .badge{background: linear-gradient(90deg,#22d3ee,#3b82f6);}
+    .price{letter-spacing:.2px}
+    .cycle-btn.active{background:rgba(255,255,255,0.1); color:white;}
+  </style>
+</head>
+<body class="text-slate-100">
+  <header class="sticky top-0 z-40 bg-[#0b1220]/80 backdrop-blur">
+    <div class="max-w-6xl mx-auto px-5 py-4 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="/images/logo.jpg" alt="PointzWin" class="w-10 h-10 rounded-full object-cover">
+        <span class="font-extrabold tracking-tight text-xl">POINTZ<span class="text-cyan-300">WIN</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a class="hover:text-white/90" href="index.html">Home</a>
+        <a class="hover:text-white/90 text-cyan-300" href="pricing.html">Pricing</a>
+        <a class="hover:text-white/90" href="#faq">FAQ</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="login.html" class="text-sm text-slate-300 hover:text-white/90">Login</a>
+        <a href="login.html" class="px-4 py-2 rounded-xl bg-cyan-500/20 text-cyan-200 border border-cyan-400/30 hover:bg-cyan-500/30">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10">
+      <div class="w-[1200px] h-[1200px] rounded-full blur-3xl bg-cyan-500/10 absolute -top-[600px] -left-[300px]"></div>
+      <div class="w-[900px] h-[900px] rounded-full blur-3xl bg-blue-500/10 absolute -bottom-[400px] -right-[200px]"></div>
+    </div>
+    <div class="max-w-6xl mx-auto px-5 pt-16 pb-10 md:pb-16">
+      <div class="grid md:grid-cols-2 items-center gap-10">
+        <div>
+          <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Structured Picks. <span class="text-cyan-300">Disciplined Betting.</span> Real Edge.</h1>
+          <p class="mt-4 text-slate-300 max-w-xl">Choose a plan that matches your level. We deliver model-backed plays with built-in bankroll control. You control risk; we filter decisions.</p>
+          <a href="#pricing" class="inline-block mt-6 px-5 py-3 rounded-xl bg-cyan-500 text-slate-900 font-semibold hover:opacity-90">See Pricing</a>
+        </div>
+        <div class="glass rounded-2xl p-6 border border-white/10">
+          <h3 class="font-semibold text-slate-200 mb-3">What you get</h3>
+          <ul class="space-y-2 text-sm text-slate-300">
+            <li class="flex items-start gap-3"><span class="text-cyan-300">▸</span> Daily picks delivered with confidence ratings</li>
+            <li class="flex items-start gap-3"><span class="text-cyan-300">▸</span> Tier-based volume controls to protect your bankroll</li>
+            <li class="flex items-start gap-3"><span class="text-cyan-300">▸</span> Weekly performance summaries for full transparency</li>
+            <li class="flex items-start gap-3"><span class="text-cyan-300">▸</span> Upgrade path from Basic → Pro → VIP when you're ready</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="py-12 md:py-16">
+    <div class="max-w-6xl mx-auto px-5">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between mb-6 gap-4">
+        <div class="flex items-center gap-4">
+          <h2 class="text-2xl md:text-3xl font-extrabold">Pricing</h2>
+          <a href="terms.html" class="text-sm text-slate-400 hover:text-white border border-slate-600 px-3 py-1 rounded-lg">Terms & Conditions</a>
+        </div>
+        <div class="flex items-center gap-2 text-sm">
+          <span class="text-slate-300">Billing:</span>
+          <div class="glass rounded-xl border border-white/10 flex p-1">
+            <button data-cycle="7" class="cycle-btn px-3 py-1 rounded-lg text-slate-200 hover:text-white active">1 Week</button>
+            <button data-cycle="15" class="cycle-btn px-3 py-1 rounded-lg text-slate-300 hover:text-white">15 Days</button>
+            <button data-cycle="30" class="cycle-btn px-3 py-1 rounded-lg text-slate-300 hover:text-white">1 Month</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="card rounded-2xl p-6">
+          <div class="flex items-center gap-3 mb-1">
+            <div class="w-9 h-9 rounded-xl grid place-items-center bg-rose-500/15 border border-rose-400/30">
+              <span>🎯</span>
+            </div>
+            <h3 class="text-xl font-bold">Basic</h3>
+          </div>
+          <p class="text-slate-300 text-sm mb-5">Start smart. Quality picks + betting slip to track your wagers.</p>
+          <div class="flex items-end gap-2 mb-2">
+            <span id="price-basic" class="price text-4xl font-extrabold">$9.99</span>
+            <span class="text-slate-400">/ <span class="billing-label">week</span></span>
+          </div>
+          <p id="picks-basic" class="text-xs text-slate-400 mb-5">2 picks/day</p>
+          <ul class="space-y-2 text-sm mb-6">
+            <li>✔ Main markets only</li>
+            <li>✔ Confidence ratings</li>
+            <li>✔ Bankroll guardrails</li>
+            <li class="opacity-60">— No parlays, no live</li>
+          </ul>
+          <a href="login.html" class="block w-full py-3 rounded-xl bg-white text-slate-900 font-semibold hover:opacity-90 text-center">Get Started</a>
+        </div>
+
+        <div class="card rounded-2xl p-6 highlight relative overflow-hidden">
+          <div class="absolute -top-3 left-1/2 -translate-x-1/2 badge text-xs text-white px-3 py-1 rounded-full">MOST POPULAR</div>
+          <div class="flex items-center gap-3 mb-1 mt-3">
+            <div class="w-9 h-9 rounded-xl grid place-items-center bg-yellow-400/15 border border-yellow-400/30">
+              <span>⚡</span>
+            </div>
+            <h3 class="text-xl font-bold">Pro</h3>
+          </div>
+          <p class="text-slate-300 text-sm mb-5">Serious betting tools. More picks, better tracking, higher edge.</p>
+          <div class="flex items-end gap-2 mb-2">
+            <span id="price-pro" class="price text-4xl font-extrabold">$13.99</span>
+            <span class="text-slate-400">/ <span class="billing-label">week</span></span>
+          </div>
+          <p id="picks-pro" class="text-xs text-slate-400 mb-5">3 picks/day</p>
+          <ul class="space-y-2 text-sm mb-6">
+            <li>✔ Pre-game + select live spots</li>
+            <li>✔ Model-backed plays</li>
+            <li>✔ Small parlays allowed</li>
+            <li>✔ Weekly performance recap</li>
+          </ul>
+          <a href="login.html" class="block w-full py-3 rounded-xl bg-cyan-500 text-slate-900 font-semibold hover:opacity-90 text-center">Get Started</a>
+        </div>
+
+        <div class="card rounded-2xl p-6 vip border border-yellow-300/20">
+          <div class="flex items-center gap-3 mb-1">
+            <div class="w-9 h-9 rounded-xl grid place-items-center bg-yellow-500/20 border border-yellow-400/50">
+              <span>👑</span>
+            </div>
+            <h3 class="text-xl font-bold">VIP</h3>
+          </div>
+          <p class="text-slate-300 text-sm mb-5">Pro betting suite. Unlimited picks, advanced slip tools, VIP support.</p>
+          <div class="flex items-end gap-2 mb-2">
+            <span id="price-vip" class="price text-4xl font-extrabold">$99.99</span>
+            <span class="text-slate-400">/ <span id="vip-billing-label">month</span></span>
+          </div>
+          <p id="picks-vip" class="text-xs text-slate-400 mb-5">Unlimited picks/day</p>
+          <ul class="space-y-2 text-sm mb-6">
+            <li>✔ All sports & markets</li>
+            <li>✔ Early access to picks</li>
+            <li>✔ Private VIP channel</li>
+            <li>✔ Personal handicapper option</li>
+          </ul>
+          <a href="login.html" class="block w-full py-3 rounded-xl bg-yellow-400 text-slate-900 font-semibold hover:opacity-90 text-center">Get Started</a>
+        </div>
+      </div>
+
+      <p class="text-xs text-slate-400 mt-6">Disclaimer: We provide analysis and opinions only. Betting involves risk. No guarantees. No refunds after picks are delivered.</p>
+    </div>
+  </section>
+
+  <section id="faq" class="py-12 md:py-16 border-t border-white/10">
+    <div class="max-w-4xl mx-auto px-5">
+      <h2 class="text-2xl md:text-3xl font-extrabold mb-8 text-center">Frequently Asked Questions</h2>
+      <div class="space-y-4">
+        <div class="card rounded-xl p-5">
+          <h4 class="font-semibold mb-2">How do I receive picks?</h4>
+          <p class="text-slate-300 text-sm">After subscribing, you'll get access to our members dashboard where picks are posted daily. Pro and VIP members also get Telegram/Discord access.</p>
+        </div>
+        <div class="card rounded-xl p-5">
+          <h4 class="font-semibold mb-2">Can I upgrade my plan?</h4>
+          <p class="text-slate-300 text-sm">Yes! You can upgrade anytime from your dashboard. Your remaining time will be prorated towards the new plan.</p>
+        </div>
+        <div class="card rounded-xl p-5">
+          <h4 class="font-semibold mb-2">What sports do you cover?</h4>
+          <p class="text-slate-300 text-sm">We cover NFL, NBA, MLB, NHL, Soccer, and more. VIP members get access to all sports and markets.</p>
+        </div>
+        <div class="card rounded-xl p-5">
+          <h4 class="font-semibold mb-2">Is there a refund policy?</h4>
+          <p class="text-slate-300 text-sm">Due to the nature of our service (picks delivered immediately), refunds are not available after picks have been accessed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-10 border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-5 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-slate-400">
+      <p>© <span id="year"></span> PointzWin. All rights reserved.</p>
+      <div class="flex gap-4">
+        <a href="terms.html" class="hover:text-white">Terms</a>
+        <a href="privacy.html" class="hover:text-white">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const cycleButtons = document.querySelectorAll('.cycle-btn');
+    const billingLabels = document.querySelectorAll('.billing-label');
+    let billingCycle = 7;
+
+    const priceMap = {
+      7:   { basic: 9.99,  pro: 13.99,  vip: 99.99 },
+      15:  { basic: 19.99, pro: 23.99,  vip: 99.99 },
+      30:  { basic: 29.99, pro: 33.99,  vip: 99.99 }
+    };
+
+    function updatePricingUI() {
+      document.getElementById('price-basic').textContent = `$${priceMap[billingCycle].basic.toFixed(2)}`;
+      document.getElementById('price-pro').textContent   = `$${priceMap[billingCycle].pro.toFixed(2)}`;
+      document.getElementById('price-vip').textContent   = '$99.99';
+
+      billingLabels.forEach(el => {
+        el.textContent = (billingCycle === 7 ? 'week' : billingCycle === 15 ? '15 days' : 'month');
+      });
+      
+      // VIP always shows month
+      document.getElementById('vip-billing-label').textContent = 'month';
+      
+      // Update picks per day based on billing cycle
+      const basicPicks = billingCycle === 7 ? '2' : billingCycle === 15 ? '4' : '6';
+      const proPicks = billingCycle === 7 ? '3' : billingCycle === 15 ? '6' : '9+';
+      document.getElementById('picks-basic').textContent = basicPicks + ' picks/day';
+      document.getElementById('picks-pro').textContent = proPicks + ' picks/day';
+    }
+
+    cycleButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        cycleButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        billingCycle = parseInt(btn.dataset.cycle);
+        updatePricingUI();
+      });
+    });
+
+    updatePricingUI();
+  </script>
+</body>
+</html>
+<script src="warning.js"></script>

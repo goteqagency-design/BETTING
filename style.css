@@ -1,0 +1,1667 @@
+:root{
+  --black:#0b0b0b;
+  --dark:#111;
+  --blue:#1f58ff;
+  --blue2:#0f3ccf;
+  --hero:#1d3f84;
+  --hero2:#143066;
+  --text:#fff;
+  --muted:rgba(255,255,255,.75);
+  --card:#2b3f75;
+  --card2:#2a3864;
+  --light:#f6f7fb;
+  --border:rgba(255,255,255,.12);
+  --shadow:0 18px 45px rgba(0,0,0,.35);
+  --r:18px;
+  --r2:22px;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:Arial, sans-serif;scroll-behavior:smooth}
+a{text-decoration:none;color:inherit}
+.container{max-width:1180px;margin:0 auto;padding:0 18px}
+
+/* TOP BANNER */
+.top-banner{
+  background:linear-gradient(90deg, #1f58ff, #00c853, #1f58ff);
+  background-size:200% 100%;
+  animation:bannerGlow 3s ease-in-out infinite;
+  padding:10px 18px;
+  text-align:center;
+}
+@keyframes bannerGlow{
+  0%,100%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+}
+.banner-content{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.banner-icon{font-size:18px}
+.banner-text{
+  color:#fff;
+  font-weight:700;
+  font-size:14px;
+}
+.banner-cta{
+  background:rgba(255,255,255,.2);
+  color:#fff;
+  padding:6px 14px;
+  border-radius:20px;
+  font-weight:700;
+  font-size:13px;
+  transition:background .2s;
+}
+.banner-cta:hover{background:rgba(255,255,255,.35)}
+
+/* NAV */
+.nav{
+  background:linear-gradient(#0b0b0b, #0a0a0a);
+  position:sticky; top:0; z-index:50;
+  border-bottom:1px solid rgba(255,255,255,.06);
+}
+.nav-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:16px 0; gap:14px;
+}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{
+  width:48px;height:48px;border-radius:999px;
+  display:grid;place-items:center;
+  background:radial-gradient(circle at 30% 30%, #4aa3ff, #1a3cff);
+  font-weight:900;
+  box-shadow:0 0 0 3px rgba(255,255,255,.12);
+}
+.logo.sm{width:38px;height:38px}
+.logo-img{
+  width:48px;height:48px;border-radius:999px;
+  object-fit:cover;
+}
+.logo-img.sm{
+  width:38px;height:38px;
+}
+.brand-text{color:#fff;font-weight:900;letter-spacing:1px;font-size:22px}
+
+.links{display:flex;gap:28px;align-items:center}
+.links a{color:rgba(255,255,255,.85);font-weight:600}
+.links a:hover{color:#fff}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:12px 18px;border-radius:12px;font-weight:700;
+  border:1px solid transparent;
+}
+.btn-blue{
+  background:linear-gradient(180deg, var(--blue), var(--blue2));
+  color:#fff;
+  box-shadow:0 10px 20px rgba(31,88,255,.25);
+}
+.btn-blue:hover{filter:brightness(1.05)}
+.btn-outline{
+  background:transparent;border-color:rgba(0,0,0,.12);color:#111;
+}
+.btn-dark{
+  background:#111;color:#fff;border-color:#111;
+}
+.w100{width:100%}
+
+.burger{display:none;background:transparent;border:0;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px 0}
+
+.mobile{display:none; padding:10px 18px 18px; gap:10px}
+.mobile a{display:block; padding:12px; border-radius:12px; background:rgba(255,255,255,.06); color:#fff}
+.mobile a.w100{margin-top:6px}
+
+/* HERO */
+.hero{
+  background:
+    linear-gradient(180deg, rgba(0,0,0,.65), rgba(0,0,0,.25)),
+    linear-gradient(135deg, var(--hero), var(--hero2));
+  color:#fff;
+  padding:70px 0 40px;
+}
+.hero-inner{text-align:center}
+.hero h1{
+  margin:0;
+  font-size:56px;
+  letter-spacing:-1px;
+}
+.hero-sub{
+  margin:18px auto 0;
+  max-width:760px;
+  font-size:18px;
+  color:rgba(255,255,255,.85);
+}
+.highlight{color:#2cff74;font-weight:900}
+
+.hero-card{
+  margin:32px auto 0;
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.18);
+  border-radius:26px;
+  padding:22px;
+  box-shadow:var(--shadow);
+  max-width:1100px;
+}
+.hero-card-top{
+  display:flex;align-items:center;justify-content:center;gap:12px;
+  color:#fff;font-weight:900;
+}
+.check{
+  width:38px;height:38px;border-radius:999px;
+  background:#0dd3ff;
+  display:grid;place-items:center;
+  color:#001018;
+  font-weight:900;
+}
+.hero-card-title{letter-spacing:1px}
+
+.wins-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:24px;
+  margin-top:24px;
+  max-width:800px;
+  margin-left:auto;
+  margin-right:auto;
+}
+.win{
+  background:linear-gradient(145deg, rgba(255,255,255,.08), rgba(255,255,255,.02));
+  border:2px solid rgba(255,255,255,.15);
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 8px 32px rgba(0,0,0,.3);
+  transition:transform .3s, box-shadow .3s;
+}
+.win:hover{
+  transform:translateY(-4px);
+  box-shadow:0 16px 48px rgba(0,0,0,.4);
+}
+.win img{
+  width:100%;
+  height:auto;
+  display:block;
+  border-radius:18px 18px 0 0;
+}
+.win-meta{
+  display:none;
+}
+.win-title{font-weight:900;letter-spacing:.5px}
+.pill{
+  display:inline-block;
+  padding:6px 10px;
+  border-radius:10px;
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.12);
+  margin-top:8px;
+  font-weight:800;
+}
+.win-line{
+  display:flex;justify-content:space-between;
+  margin-top:12px;
+  color:rgba(255,255,255,.9);
+}
+.win-line span{color:rgba(255,255,255,.7)}
+.win-src{margin-top:10px;color:#d7ffea;font-weight:700}
+
+.verified{
+  margin-top:16px;
+  color:rgba(255,255,255,.85);
+  font-weight:700;
+  letter-spacing:.5px;
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  flex-wrap:wrap;
+}
+.vb{
+  display:inline-block;
+  padding:7px 10px;
+  border-radius:999px;
+  background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.14);
+  font-size:13px;
+}
+
+/* SECTIONS */
+.section{padding:70px 0}
+.section.dark{background:#0b0b0b;color:#fff}
+.section.light{background:var(--light);color:#111}
+.section-head{margin-bottom:24px}
+.section-head.center{text-align:center}
+.section-head h2{margin:0;font-size:38px}
+.section-head p{margin:10px 0 0;color:rgba(255,255,255,.75)}
+.section.light .section-head p{color:rgba(0,0,0,.6)}
+
+/* EXPERTS */
+.experts-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+}
+.expert{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.10);
+  border-radius:22px;
+  padding:18px;
+  box-shadow:0 20px 40px rgba(0,0,0,.35);
+  text-align:center;
+}
+.avatar-wrap{position:relative; width:150px; margin:0 auto 12px}
+.avatar{
+  width:150px;height:150px;border-radius:999px;
+  object-fit:cover;
+  border:5px solid #1f58ff;
+  background:#111;
+}
+.tag{
+  position:absolute; bottom:8px; left:50%; transform:translateX(-50%);
+  background:#0f3ccf;
+  color:#fff;
+  padding:8px 12px;
+  border-radius:999px;
+  font-weight:800;
+  font-size:13px;
+  border:1px solid rgba(255,255,255,.16);
+}
+.expert h3{margin:10px 0 6px}
+.role{
+  font-weight:900;
+  letter-spacing:3px;
+  font-size:12px;
+  color:#2c8cff;
+}
+.stats{
+  display:flex;gap:10px;justify-content:center;
+  margin:14px 0;
+}
+.stat{
+  flex:1;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.10);
+  border-radius:14px;
+  padding:10px;
+}
+.big{font-size:30px;font-weight:900;color:#25e27a}
+.small{font-size:11px;color:rgba(255,255,255,.75);letter-spacing:2px}
+.bio{margin:0;color:rgba(255,255,255,.75);line-height:1.5}
+
+/* PRICING */
+.pricing-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  align-items:stretch;
+}
+.plan{
+  background:#fff;
+  border-radius:22px;
+  padding:22px;
+  border:1px solid rgba(0,0,0,.08);
+  box-shadow:0 20px 50px rgba(0,0,0,.10);
+}
+.plan-top{text-align:center}
+.plan .icon{font-size:28px}
+.plan h3{margin:10px 0 6px;font-size:28px}
+.muted{margin:0;color:rgba(0,0,0,.55)}
+.mini-plans{
+  display:flex;
+  gap:10px;
+  justify-content:center;
+  margin-top:18px;
+}
+.mini{
+  width:110px;
+  border:2px solid rgba(0,0,0,.08);
+  border-radius:14px;
+  padding:12px;
+  text-align:center;
+  background:#f8fafc;
+  position:relative;
+}
+.mini .price{font-weight:900;font-size:24px}
+.mini .sub{color:rgba(0,0,0,.6);margin-top:6px;font-weight:700}
+.mini .cap{
+  margin-top:10px;
+  background:#e9eefc;
+  padding:8px 8px;
+  border-radius:10px;
+  font-weight:800;
+  font-size:12px;
+  color:#1b2a55;
+}
+
+.best{border-color:#22c55e;background:#f0fff6}
+.best.orange{border-color:#ff6a3d;background:#fff3ef}
+.best.green{border-color:#22c55e}
+.mini.gold .price{color:#ffb000}
+
+.badge-top{
+  position:absolute;
+  top:-10px; left:50%;
+  transform:translateX(-50%);
+  background:#22c55e;
+  color:#fff;
+  font-weight:900;
+  font-size:11px;
+  padding:5px 10px;
+  border-radius:999px;
+}
+
+.plan.pop{
+  border:2px solid rgba(31,88,255,.25);
+  box-shadow:0 25px 70px rgba(31,88,255,.12);
+  position:relative;
+}
+.pop-tag{
+  position:absolute;
+  top:-14px; left:50%;
+  transform:translateX(-50%);
+  background:linear-gradient(180deg, #1f58ff, #0f3ccf);
+  color:#fff;
+  padding:7px 12px;
+  border-radius:999px;
+  font-weight:900;
+  font-size:12px;
+}
+
+.plan.vip{
+  background:linear-gradient(180deg, #ffbf00, #ffa000);
+  color:#fff;
+  border:0;
+}
+.plan.vip .muted{color:rgba(255,255,255,.85)}
+.vip-price{
+  display:flex;align-items:flex-end;justify-content:center;
+  margin:22px 0 10px;
+}
+.vip-money{font-size:56px;font-weight:900}
+.vip-sub{margin-left:8px;font-weight:800;opacity:.9}
+.vip-list{
+  margin-top:14px;
+  display:grid;
+  gap:10px;
+  font-weight:800;
+}
+.fine{margin-top:12px;color:rgb(255, 250, 250,.55);font-weight:700}
+.section.dark .fine{color:rgba(255,255,255,.72)}
+
+.login-box{
+  display:flex;flex-direction:column;gap:10px;
+  align-items:center;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.10);
+  border-radius:22px;
+  padding:26px;
+}
+
+/* FOOTER */
+.footer{
+  background:#070707;
+  color:#010f79;
+Padding:22px 0;
+  border-top:1px solid rgb(254, 250, 255,.06);
+}
+.footer-inner{
+  display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;
+  align-items:center;
+}
+.foot-right{display:flex;gap:18px;color:rgb(252, 252, 252,.8);font-weight:700}
+.foot-right a:hover{color:#fff}
+
+/* RESPONSIVE */
+@media(max-width:1050px){
+  .experts-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:950px){
+  .wins-grid{grid-template-columns:1fr}
+  .hero h1{font-size:44px}
+  .pricing-grid{grid-template-columns:1fr}
+  .mini-plans{flex-wrap:wrap}
+}
+@media(max-width:820px){
+  .links{display:none}
+  .burger{display:block}
+  .mobile.show{display:grid}
+}
+/* ===== Mobile Navbar Fix ===== */
+@media (max-width: 820px){
+  .nav-inner{
+    gap:10px;
+  }
+  .brand-text{
+    font-size:18px;
+    letter-spacing:.6px;
+  }
+  .logo{
+    width:40px;height:40px;
+  }
+  .btn{
+    padding:10px 14px;
+    border-radius:12px;
+    font-size:14px;
+    white-space:nowrap;
+  }
+  .burger{
+    width:44px;height:44px;
+    display:grid;
+    place-items:center;
+    border-radius:12px;
+  }
+  .burger span{
+    width:20px;
+  }
+}
+/* ===== Verified Wins Mobile Polish ===== */
+.win img{
+  height:160px;              /* was too big/awkward */
+  object-fit:cover;
+}
+
+@media (max-width: 950px){
+  .hero{
+    padding:54px 0 30px;
+  }
+  .hero h1{
+    font-size:36px;
+    line-height:1.08;
+  }
+  .hero-sub{
+    font-size:15px;
+    padding:0 10px;
+  }
+  .hero-card{
+    padding:14px;
+    border-radius:20px;
+  }
+  .wins-grid{
+    grid-template-columns:1fr;
+    gap:16px;
+    max-width:400px;
+  }
+  .win{
+    border-radius:16px;
+  }
+  .win-meta{
+    padding:12px;
+  }
+}
+/* Hide any placeholder win labels if they exist */
+.win-label, .win h4, .win .title-placeholder{
+  display:none !important;
+}
+/* ===== Reduce empty space above verified wins ===== */
+.hero-inner{
+  max-width: 980px;
+  margin: 0 auto;
+}
+.hero-card{
+  margin-top:22px;  /* was too large */
+}
+@media (min-width: 900px){
+  .logo-img{
+    width:56px;
+    height:56px;
+  }
+}
+/* Clickable mini pricing boxes */
+.mini{
+  display:block;
+  text-decoration:none;
+  cursor:pointer;
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+
+.mini:hover{
+  transform: translateY(-2px);
+  border-color: rgba(31,88,255,.35);
+  box-shadow: 0 12px 25px rgba(0,0,0,.10);
+}
+
+.mini:active{
+  transform: translateY(0px);
+}/* Footer right-side links (Home / Experts / Pricing / Terms) */
+.footer-links a {
+  color: rgba(255,255,255,0.85);
+  text-decoration: none;
+  font-weight: 500;
+  margin-left: 18px;
+}
+
+.footer-links a:hover {
+  color: #1f58ff;
+}
+.footer-links a:last-child {
+  opacity: 0.75;
+  font-size: 14px;
+}
+/* =========================================
+   POINTZWIN RESPONSIVE PATCH (Mobile/Tablet/Desktop)
+   Paste at the VERY BOTTOM of style.css
+========================================= */
+
+/* 1) Global safety */
+img { max-width: 100%; height: auto; }
+.container { max-width: 1180px; margin: 0 auto; padding: 0 18px; }
+
+/* Prevent horizontal scroll bugs */
+body { overflow-x: hidden; }
+* { scroll-margin-top: 90px; }
+
+/* 2) Better tap targets on mobile */
+a, button { -webkit-tap-highlight-color: transparent; }
+.btn { min-height: 44px; }
+
+/* 3) NAV: mobile layout */
+@media (max-width: 900px) {
+  .nav-inner { padding: 12px 0; }
+  .brand-text { font-size: 18px; letter-spacing: .6px; }
+  .logo, .logo-img { width: 42px; height: 42px; }
+  .links { display: none; }
+  .burger { display: block; }
+  .mobile.show { display: grid; }
+}
+
+/* 4) HERO: scalable text + spacing */
+@media (max-width: 900px) {
+  .hero { padding: 54px 0 28px; }
+  .hero h1 { font-size: 38px; line-height: 1.08; }
+  .hero-sub { font-size: 15px; padding: 0 8px; }
+  .hero-card { padding: 14px; border-radius: 20px; }
+}
+
+/* 5) Verified wins: 3 columns desktop -> 2 tablet -> 1 mobile */
+@media (max-width: 1100px) {
+  .wins-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 900px) {
+  .wins-grid { grid-template-columns: 1fr; gap: 12px; }
+  .win img { height: 160px; object-fit: cover; }
+}
+
+/* 6) Experts: keep horizontal swipe on small screens */
+.experts-grid{
+  display:grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(260px, 1fr);
+  gap: 18px;
+  overflow-x: auto;
+  padding-bottom: 12px;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+.expert { scroll-snap-align: start; min-width: 260px; }
+
+/* Desktop: show 4 columns (no swipe needed) */
+@media (min-width: 1100px) {
+  .experts-grid{
+    grid-auto-flow: initial;
+    grid-template-columns: repeat(4, 1fr);
+    overflow: visible;
+  }
+  .expert { min-width: 0; }
+}
+
+/* 7) Pricing: stack on small screens */
+@media (max-width: 1100px) {
+  .pricing-grid { grid-template-columns: 1fr; gap: 16px; }
+  .mini-plans { flex-wrap: wrap; justify-content: center; }
+  .mini { width: min(140px, 48%); }
+}
+
+/* 8) Footer: wrap links cleanly */
+@media (max-width: 900px) {
+  .footer-inner { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .foot-right, .footer-links { flex-wrap: wrap; gap: 14px; }
+}
+
+/* 9) Make cards breathe on mobile */
+@media (max-width: 600px) {
+  .section { padding: 54px 0; }
+  .section-head h2 { font-size: 30px; }
+  .plan { padding: 18px; }
+  .win-meta { padding: 12px; }
+}
+/* Fix expert sport badge position (stop it covering the top) */
+.expert .avatar-wrap{ position: relative; }
+.expert .tag{
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  top: auto !important;
+}
+.experts-section {
+  padding: 80px 6%;
+  background: #0b0b0b;
+  color: white;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 36px;
+  margin-bottom: 50px;
+}
+
+.experts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.expert-card {
+  background: linear-gradient(180deg, #111, #0a0a0a);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+.expert-img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #1f58ff;
+  margin-bottom: 15px;
+}
+
+.expert-card h3 {
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+.expert-card p {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+.expert-tag {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.nfl { background: #1f58ff; }
+.mlb { background: #19c37d; }
+.soccer { background: #f39c12; }
+.expert-img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  position: relative;
+
+  /* Premium frame */
+  border: 3px solid #1f58ff;
+  box-shadow:
+    0 0 0 6px rgba(31, 88, 255, 0.15),
+    0 18px 40px rgba(0, 0, 0, 0.75);
+
+  background: #000;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+.expert-card:hover .expert-img {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow:
+    0 0 0 6px rgba(31, 88, 255, 0.25),
+    0 30px 60px rgba(0, 0, 0, 0.9);
+}
+.expert-card {
+  position: relative;
+}
+
+.expert-tag {
+  position: absolute;
+  top: 120px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 6px 16px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 999px;
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+}
+/* Verified Wins: show 4 tickets cleanly */
+.wins-grid.wins-4{
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  align-items: stretch;
+}
+
+.win img{
+  width: 100%;
+  height: 160px;      /* keeps it consistent */
+  object-fit: cover;  /* crops nicely */
+  display: block;
+  border-radius: 14px;
+}
+
+/* Mobile: stack nicely */
+@media (max-width: 950px){
+  .wins-grid.wins-4{
+    grid-template-columns: 1fr;
+  }
+  .win img{
+    height: 190px;
+  }
+}
+/* ===== 2-by-2 Verified Wins Slider ===== */
+.wins-slider{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.wins-viewport{
+  width: min(920px, 92vw);
+  overflow:hidden;
+  border-radius: 18px;
+}
+
+.wins-track{
+  display:flex;
+  transition: transform .45s ease;
+  will-change: transform;
+}
+
+.wins-slide{
+  min-width: 100%;
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  padding: 6px 2px;
+}
+
+.wins-img{
+  width:100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,.10);
+  box-shadow: 0 18px 40px rgba(0,0,0,.35);
+}
+
+.wins-nav{
+  width:46px;height:46px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.14);
+  background: rgba(255,255,255,.06);
+  color:#fff;
+  font-size: 26px;
+  cursor:pointer;
+}
+
+.wins-nav:hover{ background: rgba(255,255,255,.10); }
+
+.wins-dots{
+  display:flex;
+  gap:10px;
+  justify-content:center;
+  margin-top: 12px;
+}
+
+.dot{
+  width:10px;height:10px;
+  border-radius:999px;
+  border:0;
+  background: rgba(255,255,255,.25);
+  cursor:pointer;
+}
+.dot.active{ background: #1f58ff; }
+
+@media (max-width: 900px){
+  .wins-slide{
+    grid-template-columns: 1fr;
+  }
+  .wins-img{
+    height: 210px;
+  }
+}
+/* ===== Make Verified Wins look like desktop on mobile ===== */
+
+/* Keep 2 columns even on mobile */
+@media (max-width: 900px){
+  .wins-grid{
+    display:grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 10px !important;
+  }
+
+  /* Make each ticket a clean “card” */
+  .win{
+    border-radius: 14px !important;
+    overflow: hidden !important;
+    border: 1px solid rgba(255,255,255,.10) !important;
+    background: rgba(0,0,0,.18) !important;
+  }
+
+  /* Force same height so it doesn’t look messy */
+  .win img{
+    width: 100% !important;
+    height: 120px !important;     /* key: uniform height */
+    object-fit: cover !important; /* crops clean */
+    display:block !important;
+  }
+}
+
+/* For very small phones */
+@media (max-width: 420px){
+  .win img{
+    height: 105px !important;
+  }
+}
+.wins-slider {
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.wins-viewport {
+  overflow: hidden;
+}
+
+.wins-track {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.wins-slide {
+  min-width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.wins-img {
+  width: 100%;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+
+/* Navigation arrows */
+.wins-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,.6);
+  color: #fff;
+  border: none;
+  font-size: 32px;
+  padding: 8px 14px;
+  cursor: pointer;
+  z-index: 10;
+  border-radius: 50%;
+}
+
+.wins-nav.prev { left: -20px; }
+.wins-nav.next { right: -20px; }
+
+/* Dots */
+.wins-dots {
+  text-align: center;
+  margin-top: 14px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  margin: 0 5px;
+  border-radius: 50%;
+  border: none;
+  background: #555;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: #00ff88;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .wins-slide {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================
+   PROFESSIONAL SMARTPHONE STYLES
+   ========================================= */
+
+/* Base mobile improvements */
+@media (max-width: 768px) {
+  
+  /* Smooth scrolling and touch optimization */
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-size: 16px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  
+  /* Container padding */
+  .container {
+    padding: 0 16px;
+  }
+  
+  /* TOP BANNER - Compact on mobile */
+  .top-banner {
+    padding: 8px 12px;
+  }
+  
+  .banner-content {
+    gap: 8px;
+  }
+  
+  .banner-icon {
+    font-size: 16px;
+  }
+  
+  .banner-text {
+    font-size: 12px;
+    line-height: 1.3;
+  }
+  
+  .banner-cta {
+    padding: 5px 12px;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+  
+  /* NAVIGATION - Clean mobile nav */
+  .nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  
+  .nav-inner {
+    padding: 12px 0;
+    gap: 8px;
+  }
+  
+  .brand {
+    gap: 8px;
+  }
+  
+  .logo-img {
+    width: 38px !important;
+    height: 38px !important;
+  }
+  
+  .brand-text {
+    font-size: 16px;
+    letter-spacing: 0.5px;
+  }
+  
+  .btn {
+    padding: 10px 16px;
+    font-size: 13px;
+    border-radius: 10px;
+    min-height: 42px;
+  }
+  
+  .burger {
+    width: 42px;
+    height: 42px;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 4px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.05);
+  }
+  
+  .burger span {
+    width: 22px;
+    height: 2px;
+    margin: 0;
+  }
+  
+  /* Mobile menu styling */
+  .mobile {
+    padding: 16px;
+    gap: 8px;
+    background: #0a0a0a;
+    border-top: 1px solid rgba(255,255,255,0.06);
+  }
+  
+  .mobile a {
+    padding: 14px 16px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+  }
+  
+  /* HERO SECTION - Professional mobile hero */
+  .hero {
+    padding: 40px 0 32px;
+  }
+  
+  .hero h1 {
+    font-size: 28px;
+    line-height: 1.15;
+    letter-spacing: -0.5px;
+    margin-bottom: 12px;
+  }
+  
+  .hero-sub {
+    font-size: 14px;
+    line-height: 1.5;
+    padding: 0 8px;
+    margin-top: 12px;
+  }
+  
+  .highlight {
+    display: inline-block;
+    margin-top: 4px;
+  }
+  
+  /* Hero card - Verified wins */
+  .hero-card {
+    margin-top: 24px;
+    padding: 16px;
+    border-radius: 18px;
+  }
+  
+  .hero-card-top {
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  
+  .check {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+  }
+  
+  .hero-card-title {
+    font-size: 13px;
+    letter-spacing: 0.5px;
+  }
+  
+  /* Wins slider mobile */
+  .wins-slider {
+    margin-top: 14px;
+    gap: 8px;
+  }
+  
+  .wins-viewport {
+    border-radius: 14px;
+  }
+  
+  .wins-slide {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 8px;
+    padding: 4px;
+  }
+  
+  .wins-img {
+    height: 130px !important;
+    border-radius: 10px;
+  }
+  
+  .wins-nav {
+    width: 36px;
+    height: 36px;
+    font-size: 20px;
+    position: static;
+    transform: none;
+  }
+  
+  .wins-nav.prev,
+  .wins-nav.next {
+    left: auto;
+    right: auto;
+  }
+  
+  .wins-dots {
+    margin-top: 10px;
+  }
+  
+  .dot {
+    width: 8px;
+    height: 8px;
+    margin: 0 4px;
+  }
+  
+  /* Verified badges */
+  .verified {
+    margin-top: 14px;
+    font-size: 12px;
+    gap: 6px;
+  }
+  
+  .verified-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    justify-content: center;
+  }
+  
+  .vb {
+    padding: 5px 10px;
+    font-size: 11px;
+  }
+  
+  /* SECTIONS - Better spacing */
+  .section {
+    padding: 50px 0;
+  }
+  
+  .section-head {
+    margin-bottom: 20px;
+  }
+  
+  .section-head h2 {
+    font-size: 26px;
+    line-height: 1.2;
+  }
+  
+  .section-head p {
+    font-size: 14px;
+    margin-top: 8px;
+  }
+  
+  /* EXPERTS - Horizontal scroll cards */
+  .experts-grid {
+    display: flex !important;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 14px;
+    padding: 8px 4px 16px;
+    margin: 0 -16px;
+    padding-left: 16px;
+    padding-right: 16px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  
+  .experts-grid::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .expert {
+    min-width: 260px;
+    max-width: 280px;
+    flex-shrink: 0;
+    scroll-snap-align: start;
+    padding: 20px 16px;
+    border-radius: 18px;
+  }
+  
+  .avatar-wrap {
+    width: 120px;
+    margin: 0 auto 16px;
+  }
+  
+  .avatar {
+    width: 120px;
+    height: 120px;
+    border-width: 3px;
+  }
+  
+  .tag {
+    padding: 6px 10px;
+    font-size: 11px;
+    bottom: 4px;
+  }
+  
+  .expert h3 {
+    font-size: 18px;
+    margin: 8px 0 4px;
+  }
+  
+  .role {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+  
+  .bio {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-top: 10px;
+  }
+  
+  /* PRICING - Stacked professional cards */
+  .pricing-grid {
+    grid-template-columns: 1fr !important;
+    gap: 20px;
+  }
+  
+  .plan {
+    padding: 24px 20px;
+    border-radius: 18px;
+  }
+  
+  .plan.pop {
+    transform: none;
+    margin: 0;
+  }
+  
+  .pop-tag {
+    top: -12px;
+    padding: 6px 14px;
+    font-size: 11px;
+  }
+  
+  .plan .icon {
+    font-size: 32px;
+  }
+  
+  .plan h3 {
+    font-size: 24px;
+    margin: 8px 0 4px;
+  }
+  
+  .muted {
+    font-size: 14px;
+  }
+  
+  /* Mini plan cards - Better mobile layout */
+  .mini-plans {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 8px;
+    margin-top: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 4px;
+  }
+  
+  .mini {
+    min-width: 100px;
+    width: auto;
+    flex: 1;
+    padding: 14px 10px;
+    border-radius: 12px;
+    scroll-snap-align: start;
+  }
+  
+  .mini .price {
+    font-size: 20px;
+  }
+  
+  .mini .sub {
+    font-size: 12px;
+    margin-top: 4px;
+  }
+  
+  .mini .cap {
+    font-size: 10px;
+    padding: 6px;
+    margin-top: 8px;
+    border-radius: 8px;
+  }
+  
+  .badge-top {
+    font-size: 9px;
+    padding: 4px 8px;
+    top: -8px;
+  }
+  
+  /* VIP plan */
+  .vip-price {
+    margin: 18px 0 12px;
+  }
+  
+  .vip-money {
+    font-size: 42px;
+  }
+  
+  .vip-sub {
+    font-size: 16px;
+  }
+  
+  .vip-list {
+    gap: 8px;
+    font-size: 14px;
+  }
+  
+  .fine {
+    font-size: 13px;
+    margin-top: 14px;
+  }
+  
+  /* LOGIN SECTION */
+  .login-box {
+    padding: 20px;
+    border-radius: 18px;
+  }
+  
+  /* FOOTER - Clean mobile footer */
+  .footer {
+    padding: 24px 0;
+  }
+  
+  .footer-inner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+  }
+  
+  .foot-left {
+    align-items: center;
+    text-align: center;
+  }
+  
+  .foot-left .brand {
+    justify-content: center;
+  }
+  
+  .foot-fine {
+    font-size: 12px;
+    margin-top: 8px;
+  }
+  
+  .foot-right {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    font-size: 14px;
+  }
+  
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 8px;
+  }
+  
+  .footer-links a {
+    margin: 0;
+    font-size: 13px;
+  }
+}
+
+/* Extra small phones (iPhone SE, etc) */
+@media (max-width: 380px) {
+  .hero h1 {
+    font-size: 24px;
+  }
+  
+  .hero-sub {
+    font-size: 13px;
+  }
+  
+  .section-head h2 {
+    font-size: 22px;
+  }
+  
+  .wins-slide {
+    gap: 6px;
+  }
+  
+  .wins-img {
+    height: 110px !important;
+  }
+  
+  .expert {
+    min-width: 240px;
+  }
+  
+  .avatar {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .avatar-wrap {
+    width: 100px;
+  }
+  
+  .mini {
+    min-width: 90px;
+    padding: 12px 8px;
+  }
+  
+  .mini .price {
+    font-size: 18px;
+  }
+  
+  .vip-money {
+    font-size: 36px;
+  }
+}
+
+/* Touch-friendly improvements */
+@media (hover: none) and (pointer: coarse) {
+  .btn,
+  .mini,
+  .banner-cta,
+  .mobile a {
+    cursor: pointer;
+    -webkit-tap-highlight-color: rgba(31, 88, 255, 0.2);
+  }
+  
+  .btn:active,
+  .mini:active {
+    transform: scale(0.98);
+  }
+}
+
+/* =========================================
+   PROFESSIONAL HERO & WINNING TICKETS (MOBILE)
+   ========================================= */
+
+@media (max-width: 768px) {
+  
+  /* HERO - Premium mobile appearance */
+  .hero {
+    padding: 36px 0 28px;
+    background: linear-gradient(180deg, 
+      rgba(0,0,0,0.7) 0%, 
+      rgba(29, 63, 132, 0.95) 50%, 
+      rgba(20, 48, 102, 1) 100%);
+  }
+  
+  .hero h1 {
+    font-size: 32px;
+    line-height: 1.1;
+    letter-spacing: -0.5px;
+    text-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    margin: 0;
+  }
+  
+  .hero-sub {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-top: 14px;
+    color: rgba(255,255,255,0.9);
+  }
+  
+  .highlight {
+    background: linear-gradient(90deg, #00ff88, #2cff74);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  /* HERO CARD - Premium glass effect */
+  .hero-card {
+    margin-top: 20px;
+    padding: 18px 14px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.12);
+    box-shadow: 
+      0 20px 50px rgba(0,0,0,0.4),
+      inset 0 1px 0 rgba(255,255,255,0.1);
+  }
+  
+  .hero-card-top {
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  
+  .check {
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+    background: linear-gradient(135deg, #00e5ff, #0dd3ff);
+    box-shadow: 0 4px 15px rgba(13, 211, 255, 0.4);
+  }
+  
+  .hero-card-title {
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  }
+  
+  /* WINNING TICKETS - Show ONE at a time on mobile (same size as desktop) */
+  .wins-slider {
+    position: relative;
+    margin-top: 10px;
+  }
+  
+  .wins-viewport {
+    border-radius: 16px;
+    overflow: hidden;
+  }
+  
+  .wins-slide {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 14px !important;
+    padding: 8px !important;
+  }
+  
+  .wins-img {
+    width: 100% !important;
+    height: 220px !important;
+    object-fit: cover !important;
+    border-radius: 14px !important;
+    border: 2px solid rgba(255,255,255,0.15) !important;
+    box-shadow: 
+      0 8px 25px rgba(0,0,0,0.35),
+      0 2px 10px rgba(0,0,0,0.2) !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+  }
+  
+  .wins-img:active {
+    transform: scale(0.98);
+  }
+  
+  /* Navigation arrows - floating style */
+  .wins-nav {
+    position: absolute !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    width: 40px !important;
+    height: 40px !important;
+    border-radius: 50% !important;
+    background: rgba(0,0,0,0.6) !important;
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255,255,255,0.2) !important;
+    color: #fff !important;
+    font-size: 22px !important;
+    z-index: 10 !important;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  }
+  
+  .wins-nav.prev {
+    left: 8px !important;
+  }
+  
+  .wins-nav.next {
+    right: 8px !important;
+  }
+  
+  .wins-nav:active {
+    background: rgba(31, 88, 255, 0.8) !important;
+    transform: translateY(-50%) scale(0.95) !important;
+  }
+  
+  /* Dots - sleek indicator */
+  .wins-dots {
+    margin-top: 14px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+  }
+  
+  .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.25);
+    border: none;
+    transition: all 0.3s ease;
+  }
+  
+  .dot.active {
+    width: 24px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #1f58ff, #00e5ff);
+  }
+  
+  /* Verified badges - premium look */
+  .verified {
+    margin-top: 16px;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    color: rgba(255,255,255,0.85);
+    text-transform: uppercase;
+  }
+  
+  .verified-badges {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    margin-top: 8px;
+  }
+  
+  .vb {
+    padding: 6px 12px;
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    backdrop-filter: blur(5px);
+  }
+}
+
+/* Extra small phones - winning tickets */
+@media (max-width: 380px) {
+  .hero h1 {
+    font-size: 26px;
+  }
+  
+  .wins-slide {
+    gap: 8px !important;
+  }
+  
+  .wins-img {
+    height: 130px !important;
+    border-radius: 12px !important;
+  }
+  
+  .wins-nav {
+    width: 34px !important;
+    height: 34px !important;
+    font-size: 18px !important;
+  }
+  
+  .wins-nav.prev {
+    left: 4px !important;
+  }
+  
+  .wins-nav.next {
+    right: 4px !important;
+  }
+}

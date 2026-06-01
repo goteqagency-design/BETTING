@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PointzWin Picks</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body{
+      margin:0;
+      background:#0b0b0b;
+      color:#fff;
+      font-family:Arial,sans-serif;
+      padding:30px;
+    }
+    h1{text-align:center;}
+    .pick{
+      background:#111;
+      padding:16px;
+      border-radius:12px;
+      margin:12px auto;
+      max-width:600px;
+    }
+    button{
+      display:block;
+      margin:30px auto;
+      padding:12px 30px;
+      border-radius:999px;
+      border:none;
+      background:#1f58ff;
+      color:#fff;
+      cursor:pointer;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>🔥 Premium Picks</h1>
+
+  <div class="pick">NBA: Over 228.5</div>
+  <div class="pick">NFL: Chiefs -3.5</div>
+  <div class="pick">Soccer: Over 2.5 Goals</div>
+
+  <button onclick="logout()">Logout</button>
+
+  <!-- 🔥 Firebase gate -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/12.7.0/firebase-app.js";
+    import {
+      getAuth,
+      onAuthStateChanged,
+      signOut
+    } from "https://www.gstatic.com/firebasejs/12.7.0/firebase-auth.js";
+
+    const firebaseConfig = {
+      ,
+      authDomain: "pointzwin-ee876.firebaseapp.com",
+      projectId: "pointzwin-ee876",
+      appId: "1:721720230494:web:38b8b094bcbf66026b2acf"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+
+    onAuthStateChanged(auth, user => {
+      if(!user) window.location.href = "login.html";
+    });
+
+    window.logout = async () => {
+      await signOut(auth);
+      window.location.href = "login.html";
+    };
+  </script>
+</body>
+</html>

@@ -1,0 +1,394 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="google-site-verification" content="HJng-kAaT2s6dV7jVdYN287gvXC2k9hhjS1j3DjtT18"/>
+    <title>PointzWin</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+<body>
+  <!-- BANNER -->
+  <div class="top-banner">
+    <div class="banner-content">
+      <span class="banner-icon">🔥</span>
+      <span class="banner-text">2026 Season Live — New picks dropping daily!</span>
+      <a href="#pricing" class="banner-cta">Get Access →</a>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">
+        <img src="/images/logo.jpg" alt="PointzWin" class="logo-img">
+        <div class="brand-text">POINTZWIN</div>
+      </div>
+
+      <nav class="links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#experts">Our Experts</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#login">Login</a>
+      </nav>
+
+      <a class="btn btn-blue" href="login.html">Sign Up</a>
+
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile" id="mobileMenu">
+      <a href="#home">Home</a>
+      <a href="#experts">Our Experts</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#login">Login</a>
+      <a class="btn btn-blue w100" href="#login.html">Sign Up</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <h1>Win Big With Expert Picks</h1>
+      <p class="hero-sub">
+        Join <b>900+</b> members winning daily with our pro handicappers.
+        <span class="highlight">76%+ Win Rate!</span>
+      </p>
+
+      <div class="hero-card">
+        <div class="hero-card-top">
+          <div class="check">✓</div>
+          <div class="hero-card-title">RECENT VERIFIED WINS</div>
+        </div>
+        <div class="wins-slider" id="winsSlider">
+          <button class="wins-nav prev" type="button" onclick="winsPrev()">‹</button>
+
+          <div class="wins-viewport">
+            <div class="wins-track" id="winsTrack">
+
+              <!-- Slide 1 -->
+              <div class="wins-slide">
+                <img class="wins-img" src="images/win1.jpg" alt="Ticket 1">
+                <img class="wins-img" src="images/win2.jpg" alt="Ticket 2">
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="wins-slide">
+                <img class="wins-img" src="WIN JPG / JPG $ 40 .jpg" alt="Ticket 3">
+                <img class="wins-img" src="WIN JPG /JPG $ 50.jpg" alt="Ticket 4">
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="wins-slide">
+                <img class="wins-img" src="WIN JPG /JPG $ 100.97.jpg" alt="Ticket 5">
+                <img class="wins-img" src="WIN JPG /JPG $46.jpg" alt="Ticket 6">
+              </div>
+
+            </div>
+          </div>
+
+          <button class="wins-nav next" type="button" onclick="winsNext()">›</button>
+        </div>
+
+        <div class="wins-dots">
+          <button class="dot active" onclick="winsGo(0)"></button>
+          <button class="dot" onclick="winsGo(1)"></button>
+          <button class="dot" onclick="winsGo(2)"></button>
+        </div>
+
+          <div class="verified">
+          VERIFIED WINNING BETS ON
+          <span class="verified-badges">
+            <span class="vb">Hard Rock</span>
+            <span class="vb">FanDuel</span>
+            <span class="vb">DraftKings</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERTS -->
+  <section class="section dark" id="experts">
+    <div class="container">
+      <div class="section-head">
+        <h2>Our Experts</h2>
+        <p>Specialists focused on one market. No noise. No guessing.</p>
+      </div>
+
+      <div class="experts-grid">
+
+        <!-- EXPERT 1 -->
+        <div class="expert">
+          <div class="avatar-wrap">
+            <img class="avatar" src="PHOTO/expert-nba.jpg" alt="NBA Expert">
+            <span class="tag">🏀 NBA</span>
+          </div>
+
+          <h3> “The Prophet”</h3>
+          <div class="role">NBA SPECIALIST</div>
+
+          <p class="bio">
+            Player props and totals specialist with a data-first approach.
+            Focused on pace, rotations, and matchup inefficiencies.
+          </p>
+        </div>
+
+        <!-- EXPERT 2 -->
+        <div class="expert">
+          <div class="avatar-wrap">
+            <img class="avatar" src="PHOTO /faith.jpg" alt="Soccer Expert">
+            <span class="tag">⚽ Soccer</span>
+          </div>
+
+          <h3> “El Maestro” </h3>
+          <div class="role">SOCCER SPECIALIST</div>
+
+          <p class="bio">
+            Covers Premier League, La Liga, and Serie A using model-based
+            edges and tactical matchup analysis.
+          </p>
+        </div>
+
+        <!-- EXPERT 3 -->
+        <div class="expert">
+          <div class="avatar-wrap">
+            <img class="avatar" src="PHOTO /djordy.jpg" alt="NFL Expert">
+            <span class="tag">🏈 NFL</span>
+          </div>
+
+          <h3> “Big Game”</h3>
+          <div class="role">NFL SPECIALIST</div>
+
+          <p class="bio">
+            Spreads and totals with strict bankroll management rules.
+            Focused on late-week line movement and playoff-level spots.
+          </p>
+        </div>
+
+        <!-- EXPERT 4 -->
+        <div class="expert">
+          <div class="avatar-wrap">
+            <img class="avatar" src="PHOTO /SENDY.jpg" alt="MLB Expert">
+            <span class="tag">⚾ MLB</span>
+          </div>
+
+          <h3> “The Slugger”</h3>
+          <div class="role">MLB SPECIALIST</div>
+
+          <p class="bio">
+            Run lines, totals, and player props across the full season.
+            Specializes in pitching matchups and ballpark factors.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- PRICING -->
+  <section class="section light" id="pricing">
+    <div class="container">
+      <div class="section-head center">
+        <h2>Pricing</h2>
+        <p>Start small. Upgrade anytime.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- BASIC -->
+        <div class="plan">
+          <div class="plan-top">
+            <div class="icon">🎯</div>
+            <h3>Basic</h3>
+            <p class="muted">Perfect for beginners</p>
+          </div>
+
+          <div class="mini-plans">
+            <a class="mini" href="https://buy.stripe.com/test_dRm8wPcyI1X24Js1WNgYU00" target="_blank" rel="noopener">
+              <div class="price">$9.99</div>
+              <div class="sub">1 Week</div>
+              <div class="cap">2 Picks/Day</div>
+            </a>
+
+            <a class="mini" href="https://buy.stripe.com/test_9B6eVd56g45a6RAcBrgYU01" target="_blank" rel="noopener">
+              <div class="price">$19.99</div>
+              <div class="sub">15 Days</div>
+              <div class="cap">4 Picks/Day</div>
+            </a>
+
+            <a class="mini best green" href="https://buy.stripe.com/test_14A5kDaqAgRW8ZIeJzgYU02" target="_blank" rel="noopener">
+              <div class="badge-top">BEST VALUE</div>
+              <div class="price">$29.99</div>
+              <div class="sub">1 Month</div>
+              <div class="cap">6 Picks/Day</div>
+            </a>
+          </div>
+
+          <a class="btn btn-outline w100" href="https://buy.stripe.com/test_14A5kDaqAgRW8ZIeJzgYU02" target="_blank" rel="noopener">
+            Choose Basic
+          </a>
+
+          <div class="fine">✅ All sports covered</div>
+        </div>
+
+        <!-- PRO -->
+        <div class="plan pop">
+          <div class="pop-tag">MOST POPULAR</div>
+
+          <div class="plan-top">
+            <div class="icon">⚡</div>
+            <h3>Pro</h3>
+            <p class="muted">For serious bettors</p>
+          </div>
+
+          <div class="mini-plans">
+            <a class="mini gold" href="https://buy.stripe.com/test_cNiaEXdCM0SYa3M0SJgYU04" target="_blank" rel="noopener">
+              <div class="price">$13.99</div>
+              <div class="sub">1 Week</div>
+              <div class="cap">3 Picks/Day</div>
+            </a>
+
+            <a class="mini gold" href="https://buy.stripe.com/test_aFa7sL2Y8fNS0tc58ZgYU05" target="_blank" rel="noopener">
+              <div class="price">$23.99</div>
+              <div class="sub">15 Days</div>
+              <div class="cap">6 Picks/Day</div>
+            </a>
+
+            <a class="mini best orange" href="https://buy.stripe.com/test_28E4gz2Y89pu4Js6d3gYU06" target="_blank" rel="noopener">
+              <div class="badge-top">BEST VALUE</div>
+              <div class="price">$33.99</div>
+              <div class="sub">1 Month</div>
+              <div class="cap">9+ Picks/Day</div>
+            </a>
+          </div>
+
+          <a class="btn btn-blue w100" href="https://buy.stripe.com/test_28E4gz2Y89pu4Js6d3gYU06" target="_blank" rel="noopener">
+            Choose Pro
+          </a>
+
+          <div class="fine">✅ VIP plays + priority updates</div>
+        </div>
+
+        <!-- VIP -->
+        <div class="plan vip">
+          <div class="plan-top">
+            <div class="icon">👑</div>
+            <h3>VIP</h3>
+            <p class="muted">Ultimate experience</p>
+          </div>
+
+          <div class="vip-price">
+            <div class="vip-money">$99.99</div>
+            <div class="vip-sub">/month</div>
+          </div>
+
+          <div class="vip-list">
+            <div>✓ Unlimited picks daily</div>
+            <div>✓ All sports & leagues</div>
+            <div>✓ Personal handicapper</div>
+            <div>✓ Exclusive VIP picks</div>
+            <div>✓ 24/7 priority support</div>
+          </div>
+
+          <a class="btn btn-dark w100" href="https://buy.stripe.com/test_aFa7sL1U41X28ZIatjgYU07" target="_blank" rel="noopener">
+            Choose VIP
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGIN ANCHOR -->
+  <section class="section dark" id="login">
+    <div class="container">
+      <div class="section-head center">
+        <h2>Login / Sign Up</h2>
+        <p>Connect this button to your signup system page (expiration gate).</p>
+      </div>
+
+      <div class="login-box">
+        <a class="btn btn-blue" href="login.html">Open Login Page</a>
+        <p class="fine">Tip: Make a separate page like <b>signup.html</b> and link it here.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="foot-left">
+        <div class="brand">
+          <img src="/images/logo.jpg" alt="PointzWin" class="logo-img sm">
+          <div class="brand-text">POINTZWIN</div>
+        </div>
+        <p class="fine foot-fine">Disclaimer: Betting involves risk. No guarantees.</p>
+      </div>
+
+      <div class="foot-right">
+        <a href="#home">Home</a>
+        <a href="#experts">Experts</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<script src="warning.js"></script>
+<div class="footer-links">
+  <a href="#home">Home</a>
+  <a href="#experts">Experts</a>
+  <a href="#pricing">Pricing</a>
+  <a href="terms.html">Terms</a>
+</div> 
+<!-- firebase.js -->
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.7.0/firebase-app.js";
+  import { getAuth } from "https://www.gstatic.com/firebasejs/12.7.0/firebase-auth.js";
+
+  const firebaseConfig = {
+    ,
+    authDomain: "pointzwin-ee876.firebaseapp.com",
+    projectId: "pointzwin-ee876",
+    storageBucket: "pointzwin-ee876.firebasestorage.app",
+    messagingSenderId: "721720230494",
+    appId: "1:721720230494:web:38b8b094bcbf66026b2acf"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  window.auth = getAuth(app);
+</script>
+  <script>
+    let winsIndex = 0;
+
+    function updateWins(){
+      const track = document.getElementById("winsTrack");
+      if(!track) return;
+      track.style.transform = `translateX(-${winsIndex * 100}%)`;
+
+      const dots = document.querySelectorAll(".wins-dots .dot");
+      dots.forEach((d,i)=> d.classList.toggle("active", i===winsIndex));
+    }
+
+    function winsNext(){
+      winsIndex = (winsIndex + 1) % 2; // 2 slides
+      updateWins();
+    }
+
+    function winsPrev(){
+      winsIndex = (winsIndex - 1 + 2) % 2;
+      updateWins();
+    }
+
+    function winsGo(i){
+      winsIndex = i;
+      updateWins();
+    }
+
+    // Auto slide every 6 seconds
+    setInterval(winsNext, 6000);
+
+    // init
+    updateWins();
+  </script>
+
